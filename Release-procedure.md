@@ -36,3 +36,5 @@
 ## Conda feedstock
 
 Please follow https://github.com/TileDB-Inc/somacore-feedstock/wiki/Release-procedure
+
+Also update https://github.com/conda-forge/somacore-feedstock
